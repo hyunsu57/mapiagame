@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapia Game - 대기실</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕵️ Mapia Game</h1>
+            <p>온라인 마피아 게임에 오신 것을 환영합니다!</p>
+        </header>
+
+        <main>
+            <section id="create-room" class="card">
+                <h2>새 방 만들기</h2>
+                <form id="create-form">
+                    <div class="form-group">
+                        <label for="room-name">방 이름:</label>
+                        <input type="text" id="room-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="max-players">최대 인원:</label>
+                        <select id="max-players" name="maxPlayers">
+                            <option value="5">5명</option>
+                            <option value="6">6명</option>
+                            <option value="7">7명</option>
+                            <option value="8">8명</option>
+                            <option value="9">9명</option>
+                            <option value="10">10명</option>
+                            <option value="11">11명</option>
+                            <option value="12">12명</option>
+                            <option value="13">13명</option>
+                            <option value="14">14명</option>
+                            <option value="15" selected>15명</option>
+                        </select>
+                    </div>
+                    <button type="submit">방 만들기</button>
+                </form>
+            </section>
+
+            <section id="room-list" class="card">
+                <h2>방 목록</h2>
+                <button id="refresh-rooms" class="refresh-btn">새로고침</button>
+                <div id="rooms-container">
+                    <p>로딩 중...</p>
+                </div>
+            </section>
+        </main>
+
+        <div id="error-message" class="error hidden"></div>
+    </div>
+
+    <script src="/js/lobby.js"></script>
+</body>
+</html>

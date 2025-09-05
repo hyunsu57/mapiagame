@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: mapia-game
+  web:
+    resources:
+      static-locations: classpath:/static/
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+mafia:
+  minPlayers: 5
+  room:
+    maxPlayers: 15
+  timer:
+    nightSeconds: 60
+    daySeconds: 120
+    voteSeconds: 45
+  storage:
+    basePath: ./data
+    backupEveryPhase: true
+  vote:
+    tiePolicy: NO_LYNCH
+
+logging:
+  level:
+    org.mapiagame: DEBUG
+    org.springframework.web.socket: DEBUG
